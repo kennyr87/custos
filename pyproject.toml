@@ -1,0 +1,11 @@
+[tool.pytest.ini_options]
+filterwarnings = [
+  "ignore::DeprecationWarning",
+]
+markers = [
+  "unit: isolated unit tests",
+  "integration: DB, APIs, external services",
+  "e2e: full stack end-to-end",
+  "skills: unit tests for skills",
+]
+addopts = ["-m", "unit or integration"]
